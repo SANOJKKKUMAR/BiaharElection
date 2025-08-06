@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Voting - Voting App</title>
+  <link rel="stylesheet" href="style.css">
+
+  
+  <style>
+/* Add this to style.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('back2.jpeg');
+  background-size: cover;      /* image pura fill kare */
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;               /* full screen height */
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  background-color: rgba(255, 255, 255, 0.8); /* white transparent background */
+  padding: 30px;
+  max-width: 600px;
+  margin: 50px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #333;
+}
+
+  </style>
+</head>
+<body>
+ 
+  <div class="container">
+    
+    <h1>Welcome, <span id="user-name"></span></h1>
+
+    <h2>Cast Your Vote</h2>
+    <div id="candidates"></div>
+<!-- 
+    <h2>🔍 Who Voted for Whom?</h2>
+    <div id="vote-history"></div> -->
+
+    <br><button onclick="logout()">Logout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

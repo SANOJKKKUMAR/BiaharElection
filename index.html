@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Voting App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <style>
+
+    body{
+      background-color: beige;
+      background-image: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1350&q=80');
+      
+    }
+
+    .photo{
+     display: flex;
+      justify-content: center;
+     
+    }
+
+    .container {
+     
+      
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.8);
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    
+    }
+    .card {
+      margin: 10px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    #h1 ,h1 {
+      text-align: center;
+      color: #baff25;
+      margin-bottom: 20px;
+    }
+ 
+  </style>
+</head>
+<body>
+
+  <h1 id="h1">Bihar Elecstion Commision Patna</h1>
+  <div class="container">
+   
+    <center>
+       <h2>Login</h2>
+      <input type="text" id="username" placeholder="Enter your name">
+    <button onclick="login()">Login</button>
+    </center>
+
+    <h2>🧑‍💼 Voters Who Already Voted:</h2>
+    <div id="vote-history-summary"></div>
+  </div>
+
+ <center> <h1>Best Leader In Bihar </h1></center>
+<div class="photo">
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="lalu.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Tejashwi Yadav</h5>
+        <p class="card-text">Party: Rashtriya Janata Dal (RJD)
+Pad: Bihar ke former Deputy Chief Minister
+Role in Election:
+
+Tejashwi Yadav Lalu Prasad Yadav ke bete hain aur RJD ke youth face hain.
+
+2024 me unhone INDIA alliance (Opposition alliance) ke under campaign kiya.
+
+Youth aur unemployed logon ke beech me unki popularity kaafi zyada hai.
+
+Unka main focus tha rozgaar, education aur badlav lana..</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="parshant.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Prashant Kishor</h5>
+        <p class="card-text">Prashant Kishor – Leader of Jan Suraj Movement in Bihar
+Prashant Kishor is a famous political strategist and now an active political leader.
+He was born in Buxar, Bihar, and worked earlier with big leaders like Narendra Modi, Nitish Kumar, Rahul Gandhi, and Mamata Banerjee to help them win elections.
+
+But now, he has started his own political journey in Bihar. He wants to change the politics of Bihar through his movement called Jan Suraj..</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="nithish2.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Nitish Kumar</h5>
+        <p class="card-text">
+Party: Janata Dal (United) – JD(U)
+Pad: Chief Minister of Bihar (many times)
+Role in Election:
+
+Nitish Kumar Bihar ke experienced aur senior leader hain.
+
+Unhone 2024 ke Lok Sabha election me NDA (BJP-led alliance) ke saath mil kar election ladha.
+
+.</p>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
